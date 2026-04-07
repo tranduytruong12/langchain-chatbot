@@ -1,0 +1,20 @@
+# ===== Core LangChain =====
+langchain>=0.2.0
+langchain-core
+langchain-community
+langchain-openai
+
+# ===== Vector Store =====
+chromadb
+langchain_chroma
+# ===== Embeddings & Tokenization =====
+tiktoken
+
+# ===== Document Loaders =====
+pypdf
+
+# ===== Text Splitting =====
+langchain-text-splitters
+
+# ===== Environment =====
+python-dotenv

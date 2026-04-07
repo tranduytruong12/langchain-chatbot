@@ -1,0 +1,77 @@
+# ==================================
+# Môi trường (Environments) & Bảo mật
+# ==================================
+.env
+.venv
+venv/
+env/
+
+# ==================================
+# Vector Database & Data (Dữ liệu cục bộ)
+# ==================================
+# Bỏ qua thư mục lưu trữ database của Chroma để repo không bị nặng
+data/chroma/
+
+# Bỏ dấu `#` ở dòng dưới nếu bạn KHÔNG muốn đẩy các file PDF lên Github
+# data/*.pdf
+
+# ==================================
+# Python: Byte-compiled / Optimized files
+# ==================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==================================
+# Unit test / coverage reports
+# ==================================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ==================================
+# IDE / Editor folders 
+# ==================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.pybuilder/
+
+# ==================================
+# OS generated files
+# ==================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
